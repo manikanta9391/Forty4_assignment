@@ -1,0 +1,40 @@
+.sidebar-container {
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-left: 20px;
+  border-radius: 20px;
+}
+.user-containers {
+  padding: 10px;
+  padding-left: 20px;
+}
+.user-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid black;
+}
+.user-icon {
+  font-size: 2rem;
+  color: #4361ee;
+}
+.total-container {
+  background-color: #4361ee;
+  border-radius: 10px;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.details {
+  padding-left: 5px;
+}
+.details h3 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0 0 4px 0;
+}
+.details p {
+  margin: 0;
+}
